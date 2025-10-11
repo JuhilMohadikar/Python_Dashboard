@@ -1,0 +1,21 @@
+KPI_DEPENDENCIES = {
+  "total_no_of_visits": ["fdw", "leave"],
+  "dr_met": ["total_no_of_visits", "fdw"],
+  "ch_met": ["total_no_of_visits", "fdw"],
+  "dr-u": ["dr_met", "total_no_of_visits"],
+  "ch-u": ["ch_met", "total_no_of_visits"],
+  "call_dr_call_avg": ["call_dr_calls", "fdw", "dr_met"],
+  "total_facetime": ["dr_met", "total_no_of_visits", "fdw"],
+  "total_screen_time": ["total_facetime", "fdw"],
+  "total_brndcode_count": ["total_screen_time", "dr_met"],
+  "total_cntnt_id_count": ["total_screen_time"],
+  "total_det_work_time_count": ["dr_met"],
+  "total_det_non_work_time_count": ["dr_met"],
+  "total_dar_work_time_count": ["fdw"],
+  "total_dar_non_work_time_count": ["fdw"],
+  "total_dr": ["dr_met"],
+  "total_ch": ["ch_met"],
+  "score_dr_class_count": ["score_doctors_planned", "fdw"],
+  "core_class_dr_count": ["core_doctors_planned", "fdw"],
+  "non_core_class_dr_count": ["noncore_doctors_planned", "fdw"]
+}
