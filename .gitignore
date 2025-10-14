@@ -206,8 +206,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-Household.db
-KPI_database.db
+*.db
 
 
 Data_science/Household.db
