@@ -8,7 +8,7 @@ import plotly.express as px
 # Connect to the SQLite database
 conn = sqlite3.connect('Household.db')
 cursor = conn.cursor()
-
+  
 # Execute the query
 cursor.execute(query)
 
